@@ -1,0 +1,37 @@
+build*
+*.pro.user
+.settings
+.classpath
+.project
+target
+*.iml
+.idea
+CMakeCache.txt
+CMakeFiles
+Makefile
+cmake_install.cmake
+*.o
+# Java
+target/
+build/
+out/
+
+# Gradle
+.gradle/
+**/build/
+gradle-app.setting
+
+# Maven
+.mvn/
+dependency-reduced-pom.xml
+
+# IDEs
+.idea/
+.vscode/
+*.class
+
+# OS
+.DS_Store
+Thumbs.db
+
+data/
